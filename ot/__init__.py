@@ -28,6 +28,7 @@ from . import smooth
 from . import stochastic
 from . import unbalanced
 from . import sliced
+from . import streaming
 from . import partial
 from . import backend
 from . import regpath
