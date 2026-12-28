@@ -493,3 +493,17 @@ Artificial Intelligence.
 \[98] Petrovic, V., Bardenet, R., & Desolneux, A. (2026). [Repulsive Monte Carlo on the sphere for the sliced Wasserstein distance](https://openreview.net/forum?id=JSiTmB6Ehu). Transactions on Machine Learning Research.
 
 \[99] Sisouk, K., Delon, J., & Tierny, J. (2025). [A User's Guide to Sampling Strategies for Sliced Optimal Transport](https://openreview.net/forum?id=ECBepTWAFG). Transactions on Machine Learning Research.
+Streaming sliced Wasserstein
+----------------------------
+
+The new module `ot.streaming` provides streaming estimators of the sliced
+Wasserstein distance between two distributions observed as streams of
+batches: projected samples are summarized on-the-fly by KLL quantile
+sketches (see `ot._kll`), so memory stays bounded by the sketch regardless
+of the number of samples seen. The main classes are
+`ot.streaming.StreamingSlicedWasserstein` and
+`ot.streaming.OneSidedStreamingSlicedWasserstein`.
+
+\[100] Karnin, Z., Lang, T., & Liberty, E. (2016). Optimal Quantile Approximation in Streams. IEEE 57th Annual Symposium on Foundations of Computer Science (FOCS).
+
+\[101] Nguyen, K., Nguyen, T.-D., Ho, N. (2025). Streaming Sliced Optimal Transport. arXiv preprint arXiv:2505.06835.
